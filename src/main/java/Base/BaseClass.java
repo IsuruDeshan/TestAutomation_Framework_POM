@@ -18,7 +18,7 @@ import java.io.IOException;
 import java.time.Duration;
 
 public class BaseClass {
-
+//Tetsing Purpose adding this comment from Test Automation Framework project
     private static final Logger logger = LogManager.getLogger(BaseClass.class);
     public WebDriver driver;
     public String browser = PropertyFileReader.getInstance().getProperty("config", "browser");

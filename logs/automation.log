@@ -1,5 +1,4 @@
-2025-09-09 13:07:26 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
-2025-09-09 13:07:33 [main] INFO  Base.BaseClass - Test case automating with : chrome
-2025-09-09 13:07:34 [main] INFO  testCases.TC001_RegisterUserTest - *** Starting TC001_RegisterUserTest ***
-2025-09-09 13:07:37 [main] INFO  testCases.TC001_RegisterUserTest - *** Ended TC001_RegisterUserTest * **
-2025-09-09 13:07:37 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@76ddd61a: 0 ms
+2025-09-17 19:49:44 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 10 ms.
+2025-09-17 19:49:56 [main] INFO  Base.BaseClass - Test case automating with : chrome
+2025-09-17 19:49:57 [main] INFO  testCases.TC001_RegisterUserTest - *** Starting TC001_RegisterUserTest ***
+2025-09-17 19:50:03 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5d2828c9: 0 ms

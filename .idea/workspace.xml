@@ -5,29 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9ae10f9-4577-4f1b-bb59-b21cb6107de5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Base/BaseClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/HomePage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/RegisterPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/RegisterSuccessPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/SingletonStudy/A.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/SingletonStudy/CheckSingleton.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utility/ChainTestReportListenerManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utility/PropertyFileReader.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utility/WebDriverConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/testCases/TC001_RegisterUserTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/chaintest.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/config.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/log4j2.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/testData.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/chaintest/Email.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/chaintest/Index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -67,7 +45,7 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/IsuruJ/IdeaProjects/SingletonDesignPattern&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/IsuruJ/Downloads/TestAutomation_Framework_POM&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
@@ -97,7 +75,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="C:/Users/IsuruJ/IdeaProjects/SingletonDesignPattern/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="C:/Users/IsuruJ/IdeaProjects/SingletonDesignPattern/testng.xml" type="TestNG" nameIsGenerated="true">
       <module name="SingletonDesignPattern" />
       <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
       <option name="TEST_OBJECT" value="SUITE" />
@@ -143,7 +121,6 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="TestNG.C:/Users/IsuruJ/IdeaProjects/SingletonDesignPattern/testng.xml" />
         <item itemvalue="TestNG.TC001_RegisterUserTest (1)" />
         <item itemvalue="TestNG.C:/Users/IsuruJ/IdeaProjects/PracticeProject/testng.xml" />
         <item itemvalue="TestNG.TC001_RegisterUserTest" />
