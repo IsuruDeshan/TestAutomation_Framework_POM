@@ -20,6 +20,7 @@ public class HomePage extends BaseClass {
 //Actions
     public void clickRegisterBtn(){
         registerBtn_ele.click();
+        System.out.println("Test the GIT branching");
+        System.out.println("Test the GIT branching");
     }
-
 }
